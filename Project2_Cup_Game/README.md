@@ -1,4 +1,6 @@
-﻿# Project 2: Interactive Vision & Voice Cup Game
+﻿# Project 2: Interactive Vision & Voice Cup Game (Group 5)
+
+**Team Members (Group 5):** Sergio Sanchez, Richard Fox, Carlos Matias
 
 ## Problem
 Track a hidden target object under moving opaque cups in real time on a quadruped robot using only a single RGB camera, ultrasonic rangefinder, and voice commands.

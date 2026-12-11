@@ -1,4 +1,6 @@
-﻿# Project 1: Autonomous Hallway Patrol & Obstacle Bypass
+﻿# Project 1: Autonomous Hallway Patrol & Obstacle Bypass (Group 5)
+
+**Team Members (Group 5):** Sergio Sanchez, Richard Fox, Carlos Matias
 
 ## Problem
 Navigate an indoor corridor autonomously between two checkpoints without pre-built LiDAR maps or GPS, while staying centered between walls, evading unexpected obstacles, and supporting instant human emergency stops.
