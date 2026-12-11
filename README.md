@@ -1,4 +1,4 @@
-# Sergio Sanchez — ITAI 2374: Robot Operating Systems & Platforms Portfolio
+﻿# Sergio Sanchez — ITAI 2374: Robot Operating Systems & Platforms Portfolio
 
 **Student:** Sergio Alejandro Sanchez | **Institution:** Houston Community College | **Instructor:** Professor Sitaram Ayyagari  
 **GitHub:** [github.com/Simon-cito](https://github.com/Simon-cito)
@@ -24,6 +24,8 @@ This repository showcases applied robotics, embedded computer vision, acoustic s
 
 ## Quick Setup & Dependencies
 ```bash
-git clone [https://github.com/Simon-cito/ITAI-2374-Robot-Operating-Sys-Platform.git](https://github.com/Simon-cito/ITAI-2374-Robot-Operating-Sys-Platform.git)
+git clone https://github.com/Simon-cito/ITAI-2374-Robot-Operating-Sys-Platform.git
 cd ITAI-2374-Robot-Operating-Sys-Platform
 pip install -r requirements.txt
+```
+*(Note: Hardware I2C/GPIO execution on Raspberry Pi OS requires `sudo python3 <script>.py` and pre-installed SunFounder `robot-hat`, `vilib`, and `pidog` system packages.)*
