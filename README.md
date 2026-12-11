@@ -30,3 +30,7 @@ cd ITAI-2374-Robot-Operating-Sys-Platform
 pip install -r requirements.txt
 ```
 *(Note: Hardware I2C/GPIO execution on Raspberry Pi OS requires `sudo python3 <script>.py` and pre-installed SunFounder `robot-hat`, `vilib`, and `pidog` system packages.)*
+
+## Demonstration Videos (Group 5)
+* **Project 1 — Autonomous Hallway Patrol & Obstacle Bypass:** https://youtu.be/OGQG5ekelLM
+* **Project 2 — Interactive Vision & Voice Cup Game:** https://youtu.be/LY1cftPHqOA
